@@ -1,4 +1,4 @@
-棋阅 · 阅读器程序按 GNU GPL v3 发布。可通过本站阅读指南中的 qiyue-source.zip 下载源代码和构建说明。
+棋阅 · 阅读器程序按 GNU GPL v3 发布。可通过本站「阅读设置」底部的 qiyue-source.zip 下载源代码和构建说明。
 
 Opening names and variations · Lichess chess-openings contributors · CC0-1.0
 https://github.com/lichess-org/chess-openings/tree/48a8c0e733facfdc9a3723fe882e51ec28014074
