@@ -1,17 +1,8 @@
-棋阅 · 阅读器程序按 GNU GPL v3 发布。可通过本站书架底部的 qiyue-source.zip 下载源代码和构建说明。
-Qiyue · The reader is distributed under the GNU GPL v3. Download qiyue-source.zip from the library footer for source code and build instructions.
+棋阅 · Stockfish 许可与第三方声明
+Qiyue · Stockfish license & third-party notices
 
-Opening names and variations · Lichess chess-openings contributors · CC0-1.0
-https://github.com/lichess-org/chess-openings/tree/48a8c0e733facfdc9a3723fe882e51ec28014074
-The SAN moves from a.tsv through e.tsv are replayed with chess.js. Each record includes the four EPD position fields.
-棋手简介提供中英文两个版本，资料来源见 src/data/players.json 的 url 字段。书中对局等级分按对应对局的记载列出。
-Player profiles are available in Chinese and English. The url field in src/data/players.json lists the source for each profile. Game ratings follow the corresponding game records.
-
-Chessground 10.5.0 · Lichess Team · GPL-3.0-or-later
-https://registry.npmjs.org/@lichess-org/chessground/-/chessground-10.5.0.tgz
-
-Chess pieces by Cburnett, GPL. SVGs from chessground.cburnett.css.
-https://en.wikipedia.org/wiki/User:Cburnett/GFDL_images/Chess
+棋局分析由本机独立运行的 Stockfish 18 Lite 提供。引擎采用 GNU GPL v3 许可。
+下方链接提供所用引擎版本的完整源代码和构建说明。
 
 Stockfish.js 18.0.8 Lite single-threaded · © 2026 Chess.com, LLC. Nathan Rugg and the Stockfish team. Networks by Linmiao Xu. GPL v3. Unmodified binaries, renamed.
 Source and build instructions for this version (npm run build-single-lite)
@@ -693,6 +684,13 @@ Public License instead of this License.  But first, please read
 <http://www.gnu.org/philosophy/why-not-lgpl.html>.
 
 
+Opening names and variations · Lichess chess-openings contributors · CC0-1.0
+https://github.com/lichess-org/chess-openings/tree/48a8c0e733facfdc9a3723fe882e51ec28014074
+The SAN moves from a.tsv through e.tsv are replayed with chess.js. Each record includes the four EPD position fields.
+棋手简介提供中英文两个版本，资料来源见 src/data/players.json 的 url 字段。书中对局等级分按对应对局的记载列出。
+Player profiles are available in Chinese and English. The url field in src/data/players.json lists the source for each profile. Game ratings follow the corresponding game records.
+
+
 react 19.3.1
 MIT License
 
@@ -831,6 +829,104 @@ INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
 CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
 ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
 POSSIBILITY OF SUCH DAMAGE.
+
+
+cm-chessboard 8.15.8 · https://github.com/shaack/cm-chessboard
+
+MIT License
+
+Copyright (c) 2017 Stefan Haack <shaack@gmail.com> (http://shaack.com)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+Chess pieces · Cburnett (Colin M. L. Burnett) and Wikimedia Commons contributors
+Additional file contributors include Antonsusi, Apathor, Cyco130, Edemaine,
+Smasongarrison and TomFryers.
+
+Qiyue uses the BSD 3-Clause option offered on each original file page.
+https://en.wikipedia.org/wiki/User:Cburnett/GFDL_images/Chess
+
+BSD 3-Clause License
+
+Copyright © The author
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+3. Neither the name of The author nor the names of its contributors may be used
+   to endorse or promote products derived from this software without specific
+   prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE AUTHOR AND CONTRIBUTORS "AS IS" AND ANY EXPRESS
+OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT
+SHALL THE AUTHOR AND CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE
+OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF
+ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Source files (Wikimedia Commons, original SVG revision time in UTC and SHA-256)
+
+https://commons.wikimedia.org/wiki/File:Chess_klt45.svg
+2022-09-11 23:42  56f55c784843b1ac272b8745d740aa2a3e6c585513ef889978916f88e5d0b70b
+
+https://commons.wikimedia.org/wiki/File:Chess_kdt45.svg
+2020-12-10 11:39  025eea92e0ef8eb1fd06b1c58d0d112948f08bf66cea6b5d003659569949b41c
+
+https://commons.wikimedia.org/wiki/File:Chess_qlt45.svg
+2021-04-26 22:48  b72b864e2a5b6c8f8afb7f260130c10e649ff063f4ef58190c00a35c56364327
+
+https://commons.wikimedia.org/wiki/File:Chess_qdt45.svg
+2021-04-26 22:46  70191a3fbc729ef629661e2419a66ab8024c49277aab8ccae3a5ef61372ab802
+
+https://commons.wikimedia.org/wiki/File:Chess_rlt45.svg
+2021-12-13 19:16  4d42ab45afd862c704eb9b35317102d453a7a6b9b71d40f18958c8eadc829e4b
+
+https://commons.wikimedia.org/wiki/File:Chess_rdt45.svg
+2021-12-13 19:15  6abf617a9e26902e0734d85897c9ca55e29d7be2928142aa21032c38967e34ba
+
+https://commons.wikimedia.org/wiki/File:Chess_blt45.svg
+2022-07-28 15:24  1d7beace24d455c923ee80d27125963eaf0287b956c5576dbf790c97ac0b97eb
+
+https://commons.wikimedia.org/wiki/File:Chess_bdt45.svg
+2021-12-13 19:07  ba67da76ce919addc60ecb8b46801def073dd54149b2c038a2d07a16d904d5e4
+
+https://commons.wikimedia.org/wiki/File:Chess_nlt45.svg
+2021-12-13 19:17  5486791207156f7ae8b8678187648df45085d726334c2862e73b077dea00641e
+
+https://commons.wikimedia.org/wiki/File:Chess_ndt45.svg
+2021-12-13 19:15  735cc58315b123a56632d4877a6b976c827481fa97bf9a5c8f459ec969bc2549
+
+https://commons.wikimedia.org/wiki/File:Chess_plt45.svg
+2020-12-11 12:45  cc7de30708dcec8f4d593a89d10893d5f9c063682039a1c441e86c44cf2096db
+
+https://commons.wikimedia.org/wiki/File:Chess_pdt45.svg
+2020-12-11 12:44  4413bf7c18a341f9723d97e6f92c985e30b6167b037e80842cea59b7541bb074
 
 
 PDF.js 6.5.438 · Mozilla and contributors · https://github.com/mozilla/pdf.js
