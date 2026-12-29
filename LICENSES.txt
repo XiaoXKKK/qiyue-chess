@@ -1,5 +1,5 @@
 棋阅 · Stockfish 许可与第三方声明
-Qiyue · Stockfish license & third-party notices
+RookRead · Stockfish license & third-party notices
 
 棋局分析由本机独立运行的 Stockfish 18 Lite 提供。引擎采用 GNU GPL v3 许可。
 下方链接提供所用引擎版本的完整源代码和构建说明。
@@ -860,7 +860,7 @@ Chess pieces · Cburnett (Colin M. L. Burnett) and Wikimedia Commons contributor
 Additional file contributors include Antonsusi, Apathor, Cyco130, Edemaine,
 Smasongarrison and TomFryers.
 
-Qiyue uses the BSD 3-Clause option offered on each original file page.
+RookRead uses the BSD 3-Clause option offered on each original file page.
 https://en.wikipedia.org/wiki/User:Cburnett/GFDL_images/Chess
 
 BSD 3-Clause License
@@ -7463,6 +7463,54 @@ SOFTWARE.
 Kokoro v1.1 · hexgrad · https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh
 
 棋阅根据 csukuangfj/kokoro-int8-multi-lang-v1_1 的资源精简词典，添加棋类读音，等比混合 zf_059 与 zf_036。
+
+English read-aloud voices
+
+Kokoro v1.0 · hexgrad · Apache License 2.0
+https://huggingface.co/hexgrad/Kokoro-82M
+The Heart style vector (af_heart.bin, unchanged) and vocabulary extracted
+from tokenizer.json come from ONNX Community's export.
+https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231
+The optional WebGPU model provided by tituslhy changes the precision of
+some operations to FP32. RookRead loads the published ONNX file unchanged.
+https://huggingface.co/tituslhy/Kokoro-82M-v1.0-ONNX-webgpu/tree/c9a7662570556940338059a3daa9f6b7cad61148
+
+Phonemizer.js 1.2.1 · Xenova · Apache License 2.0
+https://github.com/xenova/phonemizer.js/tree/6835144b7ee9043129222549c1ed2f6a27216278
+The English module bundles the npm distribution, including eSpeak NG.
+eSpeak NG · Jonathan Duddington and contributors · GPL v3 or later
+https://github.com/espeak-ng/espeak-ng
+The GPL v3 text appears above. The Apache License 2.0 text follows below.
+
+Piper · Michael Hansen · MIT License
+The optional Joe voice uses the en_US-joe-medium ONNX model. The English
+module uses the phoneme indices extracted from its configuration. The
+model card identifies the voice dataset and base dataset as CC0.
+https://huggingface.co/rhasspy/piper-voices/tree/b35e8d70c72a6e090b48d2886a80bce91d8a9593/en/en_US/joe/medium
+https://github.com/rhasspy/piper/blob/master/LICENSE.md
+
+MIT License
+
+Copyright (c) 2022 Michael Hansen
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
 
 
                                  Apache License
